@@ -3,6 +3,7 @@ h1{
 }
 body{
     background-color:darkgrey;
+    margin: 0px;
 }
 .card{
     border-style: solid;
@@ -29,4 +30,19 @@ body{
 .card button:hover{
     cursor: pointer;
     background-color: #4CAF50;
+}
+.navbar{
+    border:2px solid black;
+    text-align: center;
+    padding: 15px; /* space between the text and the border */
+    background-color: #f2f2f2;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+}
+.navbar a:hover{
+    background-color: #4CAF50;
+    color: pink;
 }
