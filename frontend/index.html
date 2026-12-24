@@ -1,29 +1,129 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>BeingInfinity | Home</title>
+
     <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-    <div class="navbar">
-        <a href="/">Home</a>
-        <a href="ask-gemini.html">Ask Gemini</a>
-        <a href="codeforces-stats.html">Codeforces Stats</a>
-        <a href="leetcode-stats.html">leetcode stats</a>
-        <a href="quip-posts.html">Quip posts</a>
-        <a href="manage-users.html">Manage Users</a>
+
+    <!-- 3D GALAXY BACKGROUND -->
+    <canvas id="universe"></canvas>
+
+    <!-- DARK GALAXY OVERLAY -->
+    <div class="galaxy-overlay"></div>
+
+    <!-- ORIGINAL NAVBAR -->
+    <nav class="navbar">
+
+        <a href="/" class="brand">
+            <span class="brand-icon">∞</span>
+            BeingInfinity
+        </a>
+
+        <div class="nav-links">
+
+            <a href="/" class="active">Home</a>
+
+            <a href="ask-gemini.html">Ask Gemini</a>
+
+            <a href="codeforces-stats.html">Codeforces Stats</a>
+
+            <a href="leetcode-stats.html">Leetcode Stats</a>
+
+            <a href="quip-posts.html">Quip Posts</a>
+
+            <a href="manage-users.html">Manage Users</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ORIGINAL CENTRAL PROFILE CARD -->
+    <main class="main-content">
+
+        <div class="card-wrapper" id="card-wrapper">
+
+            <div class="card" id="profile-card">
+
+                <div class="card-label">
+                    <span class="status-dot"></span>
+                    DIGITAL PROFILE
+                </div>
+
+                <!-- PROFILE SCANNER -->
+                <div class="scanner"></div>
+
+                <div class="profile-image-frame">
+
+                    <img
+                        src="john.png"
+                        alt="User image"
+                        id="user-image"
+                    >
+
+                </div>
+
+                <h2 id="user-name">John Doe</h2>
+
+                <p id="user-gender">Male</p>
+
+                <div class="profile-divider"></div>
+
+                <button
+                    class="action-button primary-button"
+                    onclick="toggleUser()">
+
+                    ⇄ Toggle User
+
+                </button>
+
+                <button
+                    class="action-button secondary-button"
+                    onclick="randomUser()">
+
+                    ✦ Random User
+
+                </button>
+
+                <p class="card-footer">
+                    BEING INFINITY · DIGITAL IDENTITY
+                </p>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+
+<!-- VOICE COMPANION -->
+<div class="voice-companion">
+
+    <button id="voice-button" title="Start voice commands">
+        🎙️
+    </button>
+
+    <div class="voice-status" id="voice-status">
+        Voice Companion · Click microphone to speak
     </div>
-    <!-- <h1>Hello World</h1> -->
-    <div class="card">
-        <img src="john.png" alt="User image" id="user-image">
-        <h3 id="user-name">John Doe </h3>
-        <p id="user-gender">Male</p>
-        <button onclick="toggleUser()">Toggle User</button><br>
-        <button onclick="randomUser()">Random User</button>
-        
-    </div>
-    <script src="index.js"></script>
+
+</div>
+
+    <!-- THREE.JS -->
+    <script type="module" src="index.js"></script>
+
 </body>
 </html>
